@@ -6,7 +6,7 @@ func main() {
 	const USDToEUR float64 = 1.17
 	const USDToRUB float64 = 83.20
 
-	eurToRub := USDToEUR * USDToRUB
+	const EURToRUB = USDToEUR * USDToRUB
 
-	fmt.Println("Курс евро к рублю =", eurToRub)
+	fmt.Println("Курс евро к рублю =", EURToRUB)
 }
